@@ -1,5 +1,8 @@
 # Caddy-domainnameshop
 
+## Version 2.11.2-v2.0.0
+- Add plugin for L4 proxying
+
 ## Version 2.11.2
 - Initial release based on caddy:2.11.2-alpine
 
