@@ -8,6 +8,10 @@
 
 # RustCI
 
+## Version 1.101-v1.0.0
+- Update Rust base image to rust:1.101
+- Remove cargo-edit
+
 ## Version 1.85-v1.0.0
 - Update Rust base image to `rust:1.85`
 
